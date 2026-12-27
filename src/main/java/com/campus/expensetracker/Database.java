@@ -1,5 +1,5 @@
 
-        package com.campus.expensetracker;
+package com.campus.expensetracker;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -10,9 +10,9 @@ public class Database {
     private static final String URL =
             "jdbc:mysql://localhost:3306/campus_expense_tracker";
 
-    private static final String USER = "root";
+    private static final String USER = "YOUR_USERNAME";
 
-    private static final String PASSWORD = "hello";
+    private static final String PASSWORD = "YOUR_PASSWORD";
 
     public static Connection getConnection() throws SQLException {
 
